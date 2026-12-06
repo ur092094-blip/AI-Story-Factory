@@ -1,71 +1,72 @@
-**Title:** The Stone Heart  
-**Target Duration:** 50–55 seconds  
-**Format:** YouTube Shorts (9:16 Vertical Animation)  
+**Title:** The Paper Flame  
+**Format:** YouTube Shorts (Vertical 9:16)  
+**Estimated Run Time:** 50–55 seconds  
+**Target Audience:** All ages / Family  
 
 ---
 
 ### **Character Descriptions**
 
-1. **Barnaby (The Gargoyle):**
-   * *Appearance:* A hulking, moss-dusted stone gargoyle with chipped ears, broad granite shoulders, and folded rocky wings. His expression is naturally grumpy and frozen in an ancient scowl.
-   * *Personality:* Stiff, stoic, long-forgotten, but secretly gentle.
-
-2. **Pip (The Kitten):**
-   * *Appearance:* A palm-sized, scruffy ginger kitten with oversized amber eyes, a notched white paw, and boundless curiosity.
-   * *Personality:* Fearless, loving, utterly convinced that Barnaby is just a very large, sleepy cat.
+*   **Leo (7 years old):** Expressive, wide brown eyes, messy brown hair, wearing a cozy oversized navy knit sweater. Curious, vulnerable, and full of heart.
+*   **Grandpa Joe (70s):** Kind face with gentle laugh lines, silver-white hair, soft gray woolen cardigan. Gentle and reassuring.
+*   **Ignis (The Paper Dragon):** A掌-sized origami dragon folded from shimmering crimson and gold parchment. Sharp, crisp folds that soften into fluid, lifelike motion when animated.
 
 ---
 
-### **Scene 1: The Intruder (0:00 – 0:10)**
-* **Visual Description:** High above a bustling, sunlit fantasy city, on the dizzying ledge of a clocktower. The camera swoops into Barnaby's scowling stone face. Suddenly, a tiny ginger kitten scrambles over the ledge, completely exhausted, and plops down right on the gargoyle’s giant claw.
-* **Dialogue:**  
-  *Pip:* *(Tiny, exhausted)* "Mew?"
-* **Narration:**  
-  *"Barnaby had spent two hundred years frozen in stone... until he felt something tiny, warm, and stubbornly alive."*
-* **Visual Prompt (9:16 Vertical):**  
-  *Cinematic 3D animation, Pixar style. Close-up vertical angle of an ancient, weathered granite gargoyle perched high on a sunlit Gothic cathedral ledge. A tiny, scruffy orange kitten rests asleep across the gargoyle's massive stone claw. High-detail stone texture, warm golden hour lighting, cinematic depth of field, 8k resolution.*
+### **Scene 1: The Impossible Legend (0:00 – 0:10)**
+
+*   **Scene Description:** Cozy attic bedroom. Outside the frosty window, a gray winter sky threatens a storm. Leo sits at a wooden desk holding tiny paper Ignis on his palm, tapping its snout with his finger.
+*   **Visual Prompt (Vertical 9:16, 3D Pixar-style animation):**  
+    *Close-up, vertical 9:16 aspect ratio. A young boy in an oversized knit sweater holds an intricate crimson-and-gold origami dragon in his palm. Cinematic warm indoor lighting, frost forming on the windowpane in the background. Ultra-detailed paper textures and expressive 3D character design.*
+*   **Narration (Leo, Voiceover):**  
+    *"Grandpa swore this paper dragon was alive. I told him paper can’t have a heartbeat."*
+*   **Dialogue:**  
+    **Leo:** *(whispers, sighing)* "Come on... do something."
 
 ---
 
-### **Scene 2: Gifts for a Giant (0:10 – 0:22)**
-* **Visual Description:** Quick, rhythmic montage across changing seasons. Pip leaves quirky "offerings" on Barnaby’s stone paws: a bright red autumn leaf, a shiny brass button, and a dandelion. Pip rubs his cheek affectionately against the hard, unmoving stone nose, purring. Barnaby remains completely immobile, but his stone eyes subtly track the kitten.
-* **Dialogue:**  
-  *Pip:* *(Excited chirp as he drops a shiny button)* "Purrrr!"
-* **Narration:**  
-  *"Pip didn't see a monster. He just saw a friend who needed company."*
-* **Visual Prompt (9:16 Vertical):**  
-  *Whimsical 3D animation, vertical frame. The tiny orange tabby kitten proudly drops a golden autumn leaf onto the gargoyle’s giant granite foot. Beautiful blue sky background, flying birds in distance. Soft warm cinematic lighting, expressive character animation, stylized Disney/Pixar render.*
+### **Scene 2: The Cold Creeps In (0:10 – 0:20)**
+
+*   **Scene Description:** The room suddenly shudders. The lights flicker and snap out. The wind howls violently outside. Heavy frost races across the window glass, turning the room into a deep, icy blue palette.
+*   **Visual Prompt (Vertical 9:16):**  
+    *Dramatic lighting shift to cold icy blues and deep shadows. Wind rattles the window frame. A sudden blackout plunges the cozy room into cold darkness, with visible breath mist escaping Leo's lips. Pixar-style, cinematic depth of field.*
+*   **Narration (Leo, Voiceover):**  
+    *"Then the big freeze hit. The power died... and the cold took over our home within minutes."*
 
 ---
 
-### **Scene 3: The Winter Storm (0:22 – 0:34)**
-* **Visual Description:** Night. A vicious winter blizzard howls over the cathedral spire. Snow piles up on Barnaby. Little Pip is shivering uncontrollably, curled into a tight ball against Barnaby’s frozen chest, trying in vain to find body heat in the freezing stone. 
-* **Dialogue:**  
-  *Pip:* *(Weak, trembling whimper)* "M-mew..."
-* **Narration:**  
-  *"Then came the coldest winter in a century. And stone has no warmth to give."*
-* **Visual Prompt (9:16 Vertical):**  
-  *Dramatic emotional 3D animation. Nighttime, fierce snowstorm howling around a Gothic spire. A tiny shivering ginger kitten huddled desperately against the frozen stone chest of a snow-covered gargoyle. Icy blue and cold grey tones, swirling snowflakes, cinematic atmospheric rim lighting, heartbreaking mood.*
+### **Scene 3: Grandpa's Hands (0:20 – 0:32)**
+
+*   **Scene Description:** Grandpa Joe sits in his favorite armchair, wrapped in a thin quilt, shivering visibly. His hands are trembling as he tries and fails to strike a match to light a candle.
+*   **Visual Prompt (Vertical 9:16):**  
+    *Medium shot of an elderly grandfather in an armchair under a thin quilt, shivering in the freezing room. His breath fogs in the air. A trembling hand drops a dead wooden match on the table. Emotional, tender 3D character animation.*
+*   **Dialogue:**  
+    **Grandpa Joe:** *(weak, gentle smile)* "Don't fret, Leo... it’s just a little draft..."
+*   **Narration (Leo, Voiceover):**  
+    *"He was freezing. And for the first time in my life... I saw my hero look scared."*
 
 ---
 
-### **Scene 4: The Crack (0:34 – 0:45)**
-* **Visual Description:** Camera zooms tight onto Pip’s closing eyes as the storm intensifies. Suddenly, a low, resonant rumble shakes the ledge. *CRACK.* A bright, molten-gold seam rips open across Barnaby’s chest. The stone skin fractures with ancient power, revealing a living, glowing heartbeat underneath.
-* **Dialogue:**  
-  *Sound Effect:* *(Heavy stone grinding, deep rumbling, glowing magical hum)*
-* **Narration:**  
-  *"Two centuries of an unbreakable curse... shattered by one fragile heartbeat."*
-* **Visual Prompt (9:16 Vertical):**  
-  *Epic fantasy 3D animation, macro vertical shot. Fine glowing golden cracks spreading rapidly across an ancient stone gargoyle's chest. Dusty stone fragments falling off, warm magical golden light bursting from within the granite, illuminating the kitten's face in awe. High contrast, dramatic lighting, Unreal Engine 5 aesthetic.*
+### **Scene 4: The Spark of Love (0:32 – 0:45)**
+
+*   **Scene Description:** Desperate, Leo rushes over and places the origami dragon gently into Grandpa’s shaking, cupped hands. Leo closes his own warm hands over Grandpa’s, a single tear running down his cheek. Suddenly, golden light bleeds through the paper creases.
+*   **Visual Prompt (Vertical 9:16):**  
+    *Extreme close-up on hands holding the crimson paper dragon. Intricate origami seams begin to glow with a brilliant molten-gold inner light. Tiny golden embers drift up into the air without burning the paper. Magical realism, luminous volumetric glow.*
+*   **Narration (Leo, Voiceover):**  
+    *"I remembered what Grandpa said: 'Magic doesn't wake up for toys. It wakes up for love.'"*
+*   **Sound Effect:**  
+    *A soft, rhythmic heartbeat, followed by the magical chime of paper unfurling.*
 
 ---
 
-### **Scene 5: Safe and Warm (0:45 – 0:55)**
-* **Visual Description:** The stone shell fully softens into warm, charcoal-grey skin and soft velvet wings. Barnaby gently brings his massive wing forward, curving it completely around Pip to shelter him from the biting blizzard. He draws the kitten close to his warm chest. Pip curls up, instantly purring. Barnaby cracks a gentle, protective smile into the camera.
-* **Dialogue:**  
-  *Barnaby:* *(Deep, gravelly, affectionate rumble)* "Stay warm, little one."  
-  *Pip:* *(Sleepy, content purr)*
-* **Narration:**  
-  *"Sometimes, the hardest hearts just need someone small enough to reach them."*
-* **Visual Prompt (9:16 Vertical):**  
-  *Heartwarming emotional 3D render, vertical format. A gentle, charcoal-grey gargoyle with kind glowing eyes gently wraps his large bat-like wing like a cozy blanket around a tiny ginger kitten. Cozy warm amber light radiating from the gargoyle against the cold dark snowy blizzard outside. Soft focus, tearjerker ending, cinematic quality.*
+### **Scene 5: The Golden Scarf (0:45 – 0:55)**
+
+*   **Scene Description:** Ignis magically springs to life! It unfolds into an elegant, glowing, spirit-like paper wyrm, glides in a graceful loop around Leo, and settles gently around Grandpa’s shoulders like a radiant, living scarf. The golden warmth melts the frost on the window into drops of dew. Grandpa sighs in deep comfort and winks at Leo.
+*   **Visual Prompt (Vertical 9:16):**  
+    *Wide vertical composition. A luminous origami dragon gracefully hovers and drapes around the grandfather's neck like a glowing golden scarf, bathing the entire room in warm honey light. Frost on the window melts away. The grandfather smiles warmly and winks at the boy standing beside him.*
+*   **Dialogue:**  
+    **Grandpa Joe:** *(warm, chuckling softly)* "Told you."
+*   **Narration (Leo, Voiceover):**  
+    *"Some flames aren't made of fire. They're made of family."*
+*   **Visual Ending Card:**  
+    *Ignis lets out a tiny, cheerful paper squeak, resting its head on Grandpa's cheek as the screen fades to warm gold.*
