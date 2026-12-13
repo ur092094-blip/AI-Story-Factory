@@ -1,64 +1,62 @@
-**Title:** *Barnaby’s Badge*  
-**Duration:** Approx. 50 seconds  
-**Format:** Vertical 9:16 (YouTube Shorts)  
-**Style:** 3D stylized character animation (Pixar/Illumination warmth)
+**Title:** The Winter Heart  
+**Format:** YouTube Shorts (9:16 Vertical)  
+**Target Duration:** 50–55 seconds  
+**Tone:** Heartwarming, cinematic, emotionally uplifting (Pixar-style)
 
 ---
 
-### **Characters**
+### Character Descriptions
 
-1. **Barnaby:**  
-   * **Visuals:** A chubby, scruffy French bulldog/terrier mix with warm hazel eyes, a tiny nick in his left ear, and a bright yellow high-visibility harness that is slightly too big for him.  
-   * **Personality:** Determined, gentle, fiercely protective.
-
-2. **Leo:**  
-   * **Visuals:** A 7-year-old boy with messy dark curls, shivering, wearing a worn, oversized navy-blue hoodie and muddy sneakers.  
-   * **Personality:** Vulnerable, scared, lost.
+1. **Bramble:** A gentle, 2-foot-tall forest golem carved from weathered oak bark and soft green moss. He has round, glowing amber eyes and a natural hollow cavity in his chest that radiates a warm, golden sunlight-like glow.
+2. **Pip:** A tiny, fluffy robin chick with oversized, expressive dark eyes and deep navy-and-orange feathers. He is too small to migrate and has a slightly ruffled wing.
 
 ---
 
-### **Scene 1: The Disqualification (0:00 – 0:10)**
-* **Visual:** Fast-paced, dynamic framing. Brightly lit police dog training arena. A fierce German Shepherd leaps over an obstacle. Cut to Barnaby sitting squarely at the finish line, tail wagging eagerly, licking a training dummy's nose instead of biting the protective arm. An officer sighs, stamping a large red **“REJECTED”** onto Barnaby’s folder.  
-* **Visual Prompt:** *9:16 vertical 3D Pixar-style animation. A tiny, chubby French bulldog mix in an oversized yellow harness licking a bite dummy in a sunny indoor police academy. A trainer stamps a clipboard. Soft cinematic lighting, vibrant colors.*  
-* **Narration (Voiceover):**  
-  *"Barnaby failed the K-9 police test twelve times. They said he was too slow, too soft… and entirely incapable of aggression."*  
-* **Dialogue (Officer):**  
-  *(Chuckles gently)* “You’re just not cut out for the force, buddy.”
+### Scene 1: The Cold Truth (0:00 – 0:10)
+* **Hook:** A sudden life-or-death moment in a howling snowstorm.
+* **Scene Description:** Howling white winds tear through a dead, frozen pine forest. Deep in the snowdrifts, tiny Pip is shivering violently, his feathers crusting with frost. Heavy wooden footsteps crunch through the snow—Bramble looms into view, his warm amber eyes widening with alarm.
+* **Narration (Voiceover):** "In the heart of the Great Frost, one rule was absolute: stop moving, and you freeze."
+* **Dialogue:**  
+  *Pip:* *(Faint, raspy peep)*  
+* **Visual Prompt (Vertical 9:16):**  
+  *Cinematic 3D animation, Disney-Pixar style, vertical 9:16 composition. A fierce white blizzard over a dark frozen pine forest. Extreme close-up of a tiny, adorable shivering baby robin covered in frost. Low-angle tilt up to reveal a kind-faced, 2-foot-tall wooden moss golem with glowing amber eyes approaching through deep snow.*
 
 ---
 
-### **Scene 2: The Graveyard Shift (0:10 – 0:20)**
-* **Visual:** Rain falls over a rusty, dimly lit scrapyard outside the city. Raindrops bounce off Barnaby’s nose as he sits proudly under a tin roof shelter, clutching an old flashlight in his mouth. He sweeps the light across the mud, taking his guard duty dead seriously.  
-* **Visual Prompt:** *9:16 vertical shot. Atmospheric nighttime scrapyard in heavy rain. Cinematic neon rim light. A small, resolute bulldog in a yellow harness holds a metal flashlight in his jaws, scanning puddles and towering junk piles.*  
-* **Narration (Voiceover):**  
-  *"Relegated to night guard at the junkyard, Barnaby still took his oath to serve and protect to heart."*  
-* **Sound Effects:** Distant thunder, heavy rain, sudden metallic *CLANG* of a chain-link fence shaking.
+### Scene 2: The Hollow Hearth (0:10 – 0:20)
+* **Scene Description:** Bramble scoops Pip into his rough, wooden hands. Seeing the chick fading, Bramble gently parts the moss over his chest, revealing his golden heart-core. He places Pip inside the warm hollow. Pip snuggles into the glowing cavity, closing his eyes in relief as the ice melts from his feathers.
+* **Narration (Voiceover):** "Bramble had just enough inner warmth to survive until spring. But he chose to share it."
+* **Dialogue:**  
+  *Bramble:* *(Low, rumbling wooden purr)* "Shh... safe now, little wing."
+* **Visual Prompt (Vertical 9:16):**  
+  *Pixar aesthetic, high detail, 9:16 vertical. The wooden golem gently cradles the baby bird toward his open wooden chest cavity. Inside glows a magical, warm golden heart-light. Close-up of the baby bird resting peacefully inside the glowing chest, ice crystals melting into dew, golem looking down with tender affection.*
 
 ---
 
-### **Scene 3: Intruder Alert (0:20 – 0:32)**
-* **Visual:** Barnaby’s ears prick up. The flashlight drops. Through the fog, a dark, hooded figure slips past the fence and ducks behind a stack of rusted shipping containers. Barnaby lets out a fierce, rumbling growl, baring his tiny teeth, and charges into the mud at full speed. Low tracking camera follows his paws splashing through deep water.  
-* **Visual Prompt:** *Low-angle vertical tracking shot behind a running bulldog sprinting through dark muddy puddles toward a looming shadowy silhouette in a stormy night. Dramatic blue backlight, high tension, cinematic motion blur.*  
-* **Narration (Voiceover):**  
-  *"Zero-three-hundred hours: Perimeter breached. Finally, Barnaby had a chance to show his bite."*  
-* **Sound Effects:** Intense orchestral strings, heavy breathing, sudden lightning flash illuminating the cornered intruder.
+### Scene 3: The Longest Night (0:20 – 0:32)
+* **Scene Description:** Night falls. The temperature plunges below zero. Bramble sits against a barren tree trunk, hunched forward to shield his chest from the biting wind. His bark turns pale blue with frost, and the golden glow in his eyes flickers and begins to dim. Inside, Pip sleeps soundly, warm and protected.
+* **Narration (Voiceover):** "Through the bitterest night, the cold demanded a price. And Bramble paid it, degree by degree."
+* **Dialogue:** *(No spoken words; only the howling wind fading into heavy silence).*
+* **Visual Prompt (Vertical 9:16):**  
+  *Dramatic vertical lighting, 3D animated film still. Pitch-black snowy night, biting blizzard winds. The moss golem is sitting motionless curled against an ancient frozen tree, covered in thick blue frost. His amber eye lights are fading to dim grey, while a tiny, protected golden slit of warmth remains in his curled wooden torso.*
 
 ---
 
-### **Scene 4: The Strike (0:32 – 0:42)**
-* **Visual:** Barnaby rounds the container and leaps through the air with a ferocious snarl—and lands squarely on… a dropped, soaked backpack. He skids to a stop. Huddled in the corner is no thief, but little Leo, clutching his knees, trembling violently from the cold, tears cutting through the soot on his cheeks. Barnaby’s snarl melts instantly.  
-* **Visual Prompt:** *High-angle vertical shot showing a terrified 7-year-old boy sitting in the mud cornered between shipping containers, crying. A small bulldog stands before him, posture softening, big expressive eyes wide with concern.*  
-* **Narration (Voiceover):**  
-  *"He didn't find a criminal."*  
-* **Dialogue (Leo):**  
-  *(Whimpering, voice cracking)* “P-please don’t bite…”
+### Scene 4: Frozen Silence (0:32 – 0:42)
+* **Scene Description:** Morning breaks with pale, crisp sunlight. Pip wakes up, fully healed, energetic, and chirps happily. He flutters out of the chest onto the snow, looking back to say thank you. But Bramble does not move. His eyes are dark, his limbs completely frozen solid like a lifeless wooden statue. Pip’s chirps turn anxious.
+* **Narration (Voiceover):** "Dawn came with clear skies. But Bramble’s light was gone."
+* **Dialogue:**  
+  *Pip:* *(Frantic, worried chirping, nuzzling Bramble’s frozen wooden cheek)*
+* **Visual Prompt (Vertical 9:16):**  
+  *Emotional lighting, crisp morning sun glinting on pristine white snow. 9:16 vertical shot. A healthy, fluffy baby bird hopping urgently around a completely frozen wooden golem. The golem is still, eyes unlit and frosted over. Close-up of the bird pressing its beak against the golem’s frozen cheek in desperation.*
 
 ---
 
-### **Scene 5: The True Badge (0:42 – 0:50)**
-* **Visual:** The rain turns to a gentle mist as dawn’s orange rays peek through the scrap piles. Barnaby gently pushes his favorite, dry woolen blanket across the ground with his snout into Leo’s lap. He climbs in, resting his heavy chin directly on Leo’s cold hands, radiating warmth. Leo smiles through tears and hugs the dog tight. Barnaby’s tail thumps the mud like a drum.  
-* **Visual Prompt:** *Heartwarming golden hour morning light breaking through junkyard mist. A little boy wrapped in a blanket hugs a chubby bulldog sitting on his lap. Warm depth of field, tearful smile, ultra-emotional Pixar aesthetic.*  
-* **Narration (Voiceover):**  
-  *"Barnaby wasn't built to hunt down monsters. He was built to rescue the ones who thought they were forgotten."*  
-* **On-Screen Text (Final 2 seconds):**  
-  *Protect with kindness.*
+### Scene 5: The Spark Returns (0:42 – 0:55)
+* **Scene Description:** Tears fall from Pip’s eyes onto Bramble’s frozen chest. Pip spreads his wings and lets out a clear, musical note. Suddenly, a golden spark leaps from Pip’s chest back into Bramble’s core. The glow erupts into vibrant life—cracking the frost away, turning moss bright green, and bursting fresh pink cherry blossoms across Bramble’s wooden shoulders. Bramble’s amber eyes ignite, and he smiles warmly at Pip perched on his fingertip.
+* **Narration (Voiceover):** "Because warmth given selflessly never truly dies. It simply waits to be returned."
+* **Dialogue:**  
+  *Bramble:* *(Warm, deep chuckle)* "Good morning, little wing."  
+  *Pip:* *(Happy, triumphant chirp)*
+* **Visual Prompt (Vertical 9:16):**  
+  *Vibrant, magical emotional climax, 9:16 vertical. Golden magical light bursts out from the golem's chest, shattering the ice into glittering sparkles. Green vines and vibrant pink cherry blossoms rapidly sprout along the golem’s bark. His warm amber eyes glow brightly as he gently raises a blooming wooden finger where the happy little bird perches. Golden morning sunbeams cut through the forest.*
