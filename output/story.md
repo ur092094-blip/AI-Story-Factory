@@ -1,62 +1,51 @@
-**Title:** The Winter Heart  
-**Format:** YouTube Shorts (9:16 Vertical)  
+**Title:** The Gargoyle Who Smiled  
 **Target Duration:** 50–55 seconds  
-**Tone:** Heartwarming, cinematic, emotionally uplifting (Pixar-style)
+**Format:** YouTube Shorts (Vertical 9:16)  
+**Tone:** Whimsical, heroic, heartwarming  
 
 ---
 
-### Character Descriptions
+### **Character Descriptions**
 
-1. **Bramble:** A gentle, 2-foot-tall forest golem carved from weathered oak bark and soft green moss. He has round, glowing amber eyes and a natural hollow cavity in his chest that radiates a warm, golden sunlight-like glow.
-2. **Pip:** A tiny, fluffy robin chick with oversized, expressive dark eyes and deep navy-and-orange feathers. He is too small to migrate and has a slightly ruffled wing.
-
----
-
-### Scene 1: The Cold Truth (0:00 – 0:10)
-* **Hook:** A sudden life-or-death moment in a howling snowstorm.
-* **Scene Description:** Howling white winds tear through a dead, frozen pine forest. Deep in the snowdrifts, tiny Pip is shivering violently, his feathers crusting with frost. Heavy wooden footsteps crunch through the snow—Bramble looms into view, his warm amber eyes widening with alarm.
-* **Narration (Voiceover):** "In the heart of the Great Frost, one rule was absolute: stop moving, and you freeze."
-* **Dialogue:**  
-  *Pip:* *(Faint, raspy peep)*  
-* **Visual Prompt (Vertical 9:16):**  
-  *Cinematic 3D animation, Disney-Pixar style, vertical 9:16 composition. A fierce white blizzard over a dark frozen pine forest. Extreme close-up of a tiny, adorable shivering baby robin covered in frost. Low-angle tilt up to reveal a kind-faced, 2-foot-tall wooden moss golem with glowing amber eyes approaching through deep snow.*
+1. **Barnaby:** A small, chubby stone gargoyle carved from weathered grey limestone. Unlike his terrifying peers, he has soft round features, chipped puppy-like ears, and a naturally warm, upturned smile.
+2. **Pip & The Nestlings:** A mother European robin with a bright orange chest and three tiny, fuzzy baby chicks trapped in a frail twig nest.
 
 ---
 
-### Scene 2: The Hollow Hearth (0:10 – 0:20)
-* **Scene Description:** Bramble scoops Pip into his rough, wooden hands. Seeing the chick fading, Bramble gently parts the moss over his chest, revealing his golden heart-core. He places Pip inside the warm hollow. Pip snuggles into the glowing cavity, closing his eyes in relief as the ice melts from his feathers.
-* **Narration (Voiceover):** "Bramble had just enough inner warmth to survive until spring. But he chose to share it."
-* **Dialogue:**  
-  *Bramble:* *(Low, rumbling wooden purr)* "Shh... safe now, little wing."
-* **Visual Prompt (Vertical 9:16):**  
-  *Pixar aesthetic, high detail, 9:16 vertical. The wooden golem gently cradles the baby bird toward his open wooden chest cavity. Inside glows a magical, warm golden heart-light. Close-up of the baby bird resting peacefully inside the glowing chest, ice crystals melting into dew, golem looking down with tender affection.*
+### **Scene-by-Scene Breakdown**
+
+#### **Scene 1: The Broken Rule (0:00 – 0:10)**
+* **Scene Description:** High atop an ancient gothic cathedral overlooking a misty city, menacing gargoyles glare into the storm clouds. In the middle sits Barnaby, looking round, friendly, and completely out of place.
+* **Visual Prompt (9:16):** *Stylized 3D Pixar/DreamWorks aesthetic, vertical composition. High above a gothic cathedral rooftop, fierce stone gargoyles snarling. Centered is a cute, chubby little stone gargoyle with soft glowing eyes and an innocent smile. Dark, moody clouds gather above, cinematic lighting.*
+* **Narration:** "They called Barnaby the worst gargoyle in the world… because he was built with a smile instead of fangs."
+* **Dialogue (Gruff Gargoyle, off-screen):** *"You’re supposed to terrify the dark, runt!"*
 
 ---
 
-### Scene 3: The Longest Night (0:20 – 0:32)
-* **Scene Description:** Night falls. The temperature plunges below zero. Bramble sits against a barren tree trunk, hunched forward to shield his chest from the biting wind. His bark turns pale blue with frost, and the golden glow in his eyes flickers and begins to dim. Inside, Pip sleeps soundly, warm and protected.
-* **Narration (Voiceover):** "Through the bitterest night, the cold demanded a price. And Bramble paid it, degree by degree."
-* **Dialogue:** *(No spoken words; only the howling wind fading into heavy silence).*
-* **Visual Prompt (Vertical 9:16):**  
-  *Dramatic vertical lighting, 3D animated film still. Pitch-black snowy night, biting blizzard winds. The moss golem is sitting motionless curled against an ancient frozen tree, covered in thick blue frost. His amber eye lights are fading to dim grey, while a tiny, protected golden slit of warmth remains in his curled wooden torso.*
+#### **Scene 2: The Rising Storm (0:10 – 0:20)**
+* **Scene Description:** A torrential storm strikes. Gale-force winds rip through the spires. Barnaby looks down the stone ledge and spots a frail bird's nest sliding down a slick, overflowing rain gutter toward a deadly drop.
+* **Visual Prompt (9:16):** *Dramatic storm, fierce sheets of rain, flashes of blue lightning illuminating gothic architecture. Water rushes down a mossy stone gutter, carrying a tiny twig nest with three chirping baby birds toward the edge of an abyss. High emotional stakes, kinetic camera angle.*
+* **Narration:** "Gargoyles are carved to stand still forever. But when the midnight flood threatened three tiny lives…"
 
 ---
 
-### Scene 4: Frozen Silence (0:32 – 0:42)
-* **Scene Description:** Morning breaks with pale, crisp sunlight. Pip wakes up, fully healed, energetic, and chirps happily. He flutters out of the chest onto the snow, looking back to say thank you. But Bramble does not move. His eyes are dark, his limbs completely frozen solid like a lifeless wooden statue. Pip’s chirps turn anxious.
-* **Narration (Voiceover):** "Dawn came with clear skies. But Bramble’s light was gone."
-* **Dialogue:**  
-  *Pip:* *(Frantic, worried chirping, nuzzling Bramble’s frozen wooden cheek)*
-* **Visual Prompt (Vertical 9:16):**  
-  *Emotional lighting, crisp morning sun glinting on pristine white snow. 9:16 vertical shot. A healthy, fluffy baby bird hopping urgently around a completely frozen wooden golem. The golem is still, eyes unlit and frosted over. Close-up of the bird pressing its beak against the golem’s frozen cheek in desperation.*
+#### **Scene 3: The Leap of Stone (0:20 – 0:32)**
+* **Scene Description:** Barnaby grunts, straining his ancient stone joints. Cracks spiderweb up his legs as he shatters free from his perch. He throws himself across the roof, slamming down directly over the nest and arching his stone wings into an impenetrable dome just as hail smashes down.
+* **Visual Prompt (9:16):** *Action shot. Stone joints cracking with glowing golden dust. The small stone gargoyle leaps through the violent downpour, landing protectively over the fragile nest. His wings curl around the babies as heavy hail and lightning crash against his stone back.*
+* **Dialogue (Barnaby, strained):** *"Hold on… I've got you!"*
+* **Narration:** "He broke the only rule of stone."
 
 ---
 
-### Scene 5: The Spark Returns (0:42 – 0:55)
-* **Scene Description:** Tears fall from Pip’s eyes onto Bramble’s frozen chest. Pip spreads his wings and lets out a clear, musical note. Suddenly, a golden spark leaps from Pip’s chest back into Bramble’s core. The glow erupts into vibrant life—cracking the frost away, turning moss bright green, and bursting fresh pink cherry blossoms across Bramble’s wooden shoulders. Bramble’s amber eyes ignite, and he smiles warmly at Pip perched on his fingertip.
-* **Narration (Voiceover):** "Because warmth given selflessly never truly dies. It simply waits to be returned."
-* **Dialogue:**  
-  *Bramble:* *(Warm, deep chuckle)* "Good morning, little wing."  
-  *Pip:* *(Happy, triumphant chirp)*
-* **Visual Prompt (Vertical 9:16):**  
-  *Vibrant, magical emotional climax, 9:16 vertical. Golden magical light bursts out from the golem's chest, shattering the ice into glittering sparkles. Green vines and vibrant pink cherry blossoms rapidly sprout along the golem’s bark. His warm amber eyes glow brightly as he gently raises a blooming wooden finger where the happy little bird perches. Golden morning sunbeams cut through the forest.*
+#### **Scene 4: The Silent Morning (0:32 – 0:43)**
+* **Scene Description:** Dawn breaks in brilliant hues of gold and rose. The storm has passed. Barnaby remains hunched on the ledge, completely still, his stone back fractured with deep, dangerous fissures. The mother robin flies in, chirping frantically around his silent form.
+* **Visual Prompt (9:16):** *Warm golden hour sunlight breaking through dissipating storm clouds. Steam rises from wet stone. The little gargoyle sits motionless, heavily cracked and chipped, looking frozen forever. A worried mother robin hovers near his bowed head, crying softly.*
+* **Narration:** "When morning came, Barnaby didn’t move. The cold had settled deep inside his cracks."
+
+---
+
+#### **Scene 5: The True Purpose (0:43 – 0:52)**
+* **Scene Description:** Under his wings, three unharmed chicks flutter up and nuzzle his stone cheek with tiny chirps. Suddenly, vibrant green moss and bright yellow buttercups bloom out of the cracks in Barnaby’s stone body, binding him together. Barnaby’s eyes flutter open, glowing with warm amber light, and his smile returns, broader than ever.
+* **Visual Prompt (9:16):** *Magical transformation close-up. Tiny fluffy chicks chirp lovingly against his stone cheek. Vibrant moss, blooming wildflowers, and golden light fill his cracks like Kintsugi pottery. The little gargoyle blinks open bright, glowing eyes, smiling with pure joy while birds rest on his head.*
+* **Narration:** "Barnaby was never meant to scare away monsters… he was carved to shelter the helpless."
+* **Dialogue (Barnaby, whispering happily):** *"Good morning, little ones."*
