@@ -1,56 +1,70 @@
-**Title:** The Thief of Starlight  
-**Duration:** Approx. 50 seconds  
-**Target Format:** YouTube Shorts (Vertical 9:16)  
-**Style:** 3D stylized animation (Pixar/Illumination warmth and expressive character design)
+**Title:** The Paper Shield  
+**Format:** YouTube Shorts (Vertical 9:16)  
+**Target Duration:** ~50 seconds  
+**Tone:** Heartwarming, cinematic, family-friendly  
 
 ---
 
-### **Character Descriptions**
+### Character Descriptions
 
-*   **Barnaby:** A scrappy, scruffy little terrier-mix with sandy-cream fur, one floppy ear, one upright ear, and a threadbare red bandana tied around his neck. Huge, expressive amber eyes filled with determination.
-*   **Mia:** A sweet, frail 7-year-old girl sitting in a hospital bed. She wears a soft knitted sky-blue beanie and cozy yellow pajamas. Her face lights up with a radiant smile.
-
----
-
-### **Scene 1: The Master Thief** *(0:00 - 0:10)*
-
-*   **Scene Description:** A bustling city marketplace. Barnaby suddenly leaps onto a jeweler's outdoor cart, snatches a dangling glass crystal prism in his mouth, and bolts as the baker and merchant shout in surprise.
-*   **Visual Prompt (Vertical 9:16):** *Stylized 3D animation, Disney Pixar aesthetic, a scruffy terrier puppy with a red bandana sprinting toward camera holding a glittering glass crystal prism in mouth, busy colorful street market blurred in background, vibrant morning sunlight, dynamic action shot.*
-*   **Narration:** "Barnaby was the city’s most notorious thief. But he didn’t steal sausages, and he didn’t steal gold."
-*   **Dialogue (Merchant):** *"Hey! Drop that!"*
+1. **Cinder (The Origami Dragon):**  
+   A palm-sized dragon folded from vibrant crimson-and-gold craft paper. He has expressive black ink-dot eyes, sharp paper creases, and a brave, protective spirit.
+2. **Maya (6 years old):**  
+   A sweet little girl with curly dark hair, flushed pink cheeks from a high fever, wearing cozy pastel pajamas under a heavy quilt.
 
 ---
 
-### **Scene 2: The Secret Stash** *(0:10 - 0:20)*
-
-*   **Scene Description:** Barnaby slips under a loose wooden fence into a quiet, overgrown alley. He drops the prism onto a mound of hoarded treasures: shiny silver spoons, discarded mirrors, and golden foil wrappers.
-*   **Visual Prompt (Vertical 9:16):** *Pixar style, scruffy sandy puppy carefully placing a sparkling crystal into a small pile of shiny trinkets, spoons, and glass marbles, cozy shadowed alleyway illuminated by beams of sunlight, close-up emotive shot.*
-*   **Narration:** "He only wanted things that could catch the light."
-
----
-
-### **Scene 3: The Midnight Project** *(0:20 - 0:32)*
-
-*   **Scene Description:** Under the moonlight, Barnaby works clumsily but passionately, using his paws and teeth to knot discarded twine around each shiny object, tying them all to a willow branch.
-*   **Visual Prompt (Vertical 9:16):** *Night scene, soft cinematic blue moonlight, close-up of terrier puppy's paws and snout carefully tying string around a prism and silver spoon, magical dust motes in air, determined and loving expression.*
-*   **Narration:** "All night, he worked in secret... crafting something out of the city's forgotten trash."
+### Scene 1: The Midnight Threat (0:00 - 0:10)
+* **Duration:** 10s  
+* **Scene Description:** A dark bedroom lit only by moonlight. Misty, dark shadows shaped like grasping claws creep over the edge of Maya’s bed toward her face. Suddenly, a tiny crimson figure leaps directly into the camera frame with a sharp paper flutter.  
+* **Visual Prompt (9:16):** *Cinematic 3D animation, vertical composition. A cozy, moonlit children’s bedroom. Murky shadowy tendrils creep toward a sick little girl asleep in bed. In the foreground, a tiny red-and-gold origami dragon stands boldly on the quilt, wings flared, chest puffed out bravely. Pixar style, soft volumetric lighting.*  
+* **Narration (Voiceover - Warm, dramatic):**  
+  *"Every night your fever raged, you thought you were fighting it alone."*  
+* **Dialogue (SFX):**  
+  *(Cinder lets out a defiant, squeaky paper roar: "Chrr-krrr!")*
 
 ---
 
-### **Scene 4: The Climb** *(0:32 - 0:42)*
+### Scene 2: The Fiery Sacrifice (0:10 - 0:22)
+* **Duration:** 12s  
+* **Scene Description:** The dark tendril lunges. Cinder darts into the air, doing an aerial loop. He opens his paper jaws, unleashing a blinding burst of warm golden light that sears the darkness into dust. However, the magical heat instantly scorches Cinder’s paper wing and tail into brittle gray ash.  
+* **Visual Prompt (9:16):** *Dynamic vertical action shot. Tiny origami dragon hovering mid-air, breathing radiant golden starlight into the face of a smoky nightmare monster. The edges of the paper dragon’s wings are smoldering and crumbling into glowing embers. Intense contrast, magical sparkles, high detail.*  
+* **Narration:**  
+  *"He wasn’t made of armor. Just folded paper and fierce love."*  
+* **Dialogue:**  
+  *(Maya murmurs in her sleep, smiling slightly as the darkness dissolves)*
 
-*   **Scene Description:** Dawn breaks. Barnaby drags the heavy, jingling contraption up the metal steps of a hospital fire escape, panting, paws slipping, until he reaches the third-floor ledge outside a quiet window.
-*   **Visual Prompt (Vertical 9:16):** *Low angle view, dawn sky with pink and gold clouds, small scruffy dog gripping a bundle of twine in mouth, climbing rusty industrial fire escape stairs outside a modern brick hospital building, heroic composition.*
-*   **Narration:** "He carried it three stories up, where the walls were cold and quiet..."
+---
+
+### Scene 3: The Falling Ember (0:22 - 0:32)
+* **Duration:** 10s  
+* **Scene Description:** Exhausted, Cinder glides down and lands gently beside Maya’s hand. He nuzzles his pointed paper snout against her warm knuckle one last time. With a soft chime, his entire body disintegrates into a small, sparkling pile of silver-gray ash. Maya takes a deep, calm breath—her fever has completely broken.  
+* **Visual Prompt (9:16):** *Close-up emotional shot. A tiny origami dragon leaning affectionately against a sleeping child’s hand. The dragon's body is dissolving into delicate, glowing silver paper ash on the bedsheets. Warm morning dawn starting to tint the room with amber light.*  
+* **Narration:**  
+  *"He gave his last breath to take away your storm."*  
+* **Dialogue:**  
+  *(Soft, magical wind chime sound effect fading into silence)*
 
 ---
 
-### **Scene 5: Starlight for Mia** *(0:42 - 0:55)*
-
-*   **Scene Description:** Barnaby hooks the branch onto the window latch. The rising sun strikes the crystals, instantly showering the sterile hospital room in a thousand dancing rainbow sparkles. Inside, little Mia wakes up, gasping in wonder. She looks out the glass and sees Barnaby panting happily, tail wagging at full speed.
-*   **Visual Prompt (Vertical 9:16):** *Inside a cozy hospital room, sunrise blindingly hits a handmade sun-catcher hanging outside window, thousands of rainbow light flares dancing across walls, a sick young girl wearing a blue beanie smiling with sheer joy at the scruffy puppy wagging outside the windowpane, warm and deeply emotional lighting.*
-*   **Dialogue (Mia):** *(Soft, breathless whisper)* *"Barnaby... you brought the stars to me."*
-*   **Narration:** "Because when your best friend can't go outside to see the sunrise... you bring the sunrise to her."
+### Scene 4: Empty Bedside (0:32 - 0:42)
+* **Duration:** 10s  
+* **Scene Description:** Golden morning sunlight pours through the window. Maya sits up fully energized, cheeks bright and healthy. She smiles, then freezes as she looks at her nightstand and blanket. She sees only the tiny pile of ash where her paper toy used to sit. A single tear rolls down her cheek.  
+* **Visual Prompt (9:16):** *Eye-level medium shot. A healthy, wide-eyed little girl sitting up in bed under bright morning sun. She gazes down at a small mound of silver ash on her sheets with tears welling in her eyes, looking both heartbroken and deeply grateful. Emotional storytelling.*  
+* **Narration:**  
+  *"When you finally woke up, he was gone."*  
+* **Dialogue (Maya - Whisper):**  
+  *"You saved me..."*
 
 ---
-*(End Screen: Follow for more daily heartwarming stories!)*
+
+### Scene 5: The Promise Kept (0:42 - 0:52)
+* **Duration:** 10s  
+* **Scene Description:** Maya wipes her tear and smiles with fierce determination. Her hands rapidly fold a sheet of brilliant turquoise craft paper. She places the brand-new paper dragon onto the nightstand and whispers into its paper ear. Suddenly, its ink-drawn eyes blink, its wings flap, and it playfully nudges her index finger.  
+* **Visual Prompt (9:16):** *Vertical close-up. Little girl’s hands gently place a freshly folded turquoise origami dragon on a sunlit wooden desk. The new dragon pops to life, tilting its head with a happy expression and nuzzling her fingertip. Magical warmth, uplifting atmosphere.*  
+* **Narration:**  
+  *"Because real guardians never die... they just wait to be remade."*  
+* **Dialogue (Maya):**  
+  *"Welcome back, buddy."*  
+* **Dialogue (New Dragon SFX):**  
+  *(A tiny, cheerful chirp: "Pip-pip!")*
