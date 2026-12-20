@@ -1,70 +1,69 @@
-**Title:** The Paper Shield  
+**Title:** The Little Yarn Thief  
 **Format:** YouTube Shorts (Vertical 9:16)  
-**Target Duration:** ~50 seconds  
-**Tone:** Heartwarming, cinematic, family-friendly  
+**Estimated Run Time:** 50–55 seconds  
+**Tone:** Wholesome, Suspenseful Hook, Tear-jerking & Heartwarming Ending  
 
 ---
 
-### Character Descriptions
+### **Character Descriptions**
 
-1. **Cinder (The Origami Dragon):**  
-   A palm-sized dragon folded from vibrant crimson-and-gold craft paper. He has expressive black ink-dot eyes, sharp paper creases, and a brave, protective spirit.
-2. **Maya (6 years old):**  
-   A sweet little girl with curly dark hair, flushed pink cheeks from a high fever, wearing cozy pastel pajamas under a heavy quilt.
-
----
-
-### Scene 1: The Midnight Threat (0:00 - 0:10)
-* **Duration:** 10s  
-* **Scene Description:** A dark bedroom lit only by moonlight. Misty, dark shadows shaped like grasping claws creep over the edge of Maya’s bed toward her face. Suddenly, a tiny crimson figure leaps directly into the camera frame with a sharp paper flutter.  
-* **Visual Prompt (9:16):** *Cinematic 3D animation, vertical composition. A cozy, moonlit children’s bedroom. Murky shadowy tendrils creep toward a sick little girl asleep in bed. In the foreground, a tiny red-and-gold origami dragon stands boldly on the quilt, wings flared, chest puffed out bravely. Pixar style, soft volumetric lighting.*  
-* **Narration (Voiceover - Warm, dramatic):**  
-  *"Every night your fever raged, you thought you were fighting it alone."*  
-* **Dialogue (SFX):**  
-  *(Cinder lets out a defiant, squeaky paper roar: "Chrr-krrr!")*
+1. **Barnaby (The Cat):** A scruffy, one-eared ginger tabby cat with oversized bright green eyes and a perpetually serious, mission-driven expression. Wears a slightly frayed brown collar with no tag.
+2. **Mrs. Gable:** A sweet, chubby-cheeked grandmother with a neat silver bun, round wire-rimmed spectacles, and a soft lavender knit cardigan.
+3. **Pip (The Puppy):** An impossibly tiny, flop-eared white puppy with a brown patch over one eye, small enough to fit inside a teacup.
 
 ---
 
-### Scene 2: The Fiery Sacrifice (0:10 - 0:22)
-* **Duration:** 12s  
-* **Scene Description:** The dark tendril lunges. Cinder darts into the air, doing an aerial loop. He opens his paper jaws, unleashing a blinding burst of warm golden light that sears the darkness into dust. However, the magical heat instantly scorches Cinder’s paper wing and tail into brittle gray ash.  
-* **Visual Prompt (9:16):** *Dynamic vertical action shot. Tiny origami dragon hovering mid-air, breathing radiant golden starlight into the face of a smoky nightmare monster. The edges of the paper dragon’s wings are smoldering and crumbling into glowing embers. Intense contrast, magical sparkles, high detail.*  
+### **Scene 1: The Heist**
+* **Duration:** 0:00 – 0:10 (10s)
+* **Scene Description:** An atmospheric twilight scene. A pair of intense green eyes glow in the shadows of a cozy wooden front porch. Barnaby darts swiftly toward a wicker basket filled with vibrant balls of knitting yarn. With precision, he grabs an enormous ball of teal yarn in his jaws and bolts into the misty rain.
+* **Visual Prompt:**  
+  *3D Pixar-style animation, vertical 9:16. A scruffy ginger tabby cat with one notched ear sneaking onto a cozy wooden porch at dusk. Soft warm porch light, misty blue rain outside. The cat snatches a large bright teal ball of yarn in his mouth and sprints away into the shadows. Cinematic lighting, adorable, expressive.*
+* **SFX / Music:** Sneaky pizzicato strings; soft patter of rain.
 * **Narration:**  
-  *"He wasn’t made of armor. Just folded paper and fierce love."*  
-* **Dialogue:**  
-  *(Maya murmurs in her sleep, smiling slightly as the darkness dissolves)*
+  *"For two weeks straight, Mrs. Gable’s porch was hit by the town’s craftiest thief."*
 
 ---
 
-### Scene 3: The Falling Ember (0:22 - 0:32)
-* **Duration:** 10s  
-* **Scene Description:** Exhausted, Cinder glides down and lands gently beside Maya’s hand. He nuzzles his pointed paper snout against her warm knuckle one last time. With a soft chime, his entire body disintegrates into a small, sparkling pile of silver-gray ash. Maya takes a deep, calm breath—her fever has completely broken.  
-* **Visual Prompt (9:16):** *Close-up emotional shot. A tiny origami dragon leaning affectionately against a sleeping child’s hand. The dragon's body is dissolving into delicate, glowing silver paper ash on the bedsheets. Warm morning dawn starting to tint the room with amber light.*  
-* **Narration:**  
-  *"He gave his last breath to take away your storm."*  
-* **Dialogue:**  
-  *(Soft, magical wind chime sound effect fading into silence)*
+### **Scene 2: The Trap**
+* **Duration:** 0:10 – 0:20 (10s)
+* **Scene Description:** Inside her cozy living room, Mrs. Gable peeks through the curtains, holding a fresh ball of bright pink yarn. She steps outside onto the porch and intentionally sets the loose end of the yarn on the railing before stepping back inside. Outside, Barnaby swoops in, grabs the pink ball, and bolts—leaving an unbroken neon-pink trail behind him.
+* **Visual Prompt:**  
+  *3D animation, 9:16 portrait. A kind elderly woman with a silver bun and round spectacles watching through rain-streaked glass. She smiles knowingly. Cut to: the ginger cat running through a dark alleyway, holding a bright pink yarn ball, leaving a visible glowing pink thread across the wet pavement.*
+* **Dialogue (Mrs. Gable):**  
+  *(Whispering with a gentle chuckle)* “Gotcha this time, little bandit.”
+* **SFX / Music:** A playful suspenseful cello rhythm starts building.
 
 ---
 
-### Scene 4: Empty Bedside (0:32 - 0:42)
-* **Duration:** 10s  
-* **Scene Description:** Golden morning sunlight pours through the window. Maya sits up fully energized, cheeks bright and healthy. She smiles, then freezes as she looks at her nightstand and blanket. She sees only the tiny pile of ash where her paper toy used to sit. A single tear rolls down her cheek.  
-* **Visual Prompt (9:16):** *Eye-level medium shot. A healthy, wide-eyed little girl sitting up in bed under bright morning sun. She gazes down at a small mound of silver ash on her sheets with tears welling in her eyes, looking both heartbroken and deeply grateful. Emotional storytelling.*  
+### **Scene 3: The Trail**
+* **Duration:** 0:20 – 0:31 (11s)
+* **Scene Description:** Mrs. Gable steps into the dim, chilly alleyway holding an umbrella. She follows the pink string winding around garbage cans and puddles. The atmosphere shifts from playful mystery to somber, damp cold. As she reaches the end of the alley, the string disappears under an old, waterlogged wooden shipping pallet.
+* **Visual Prompt:**  
+  *3D animation, 9:16. An elderly woman in a lavender sweater and yellow umbrella following a bright pink yarn thread into a cold, shadowy brick alleyway. Puddles reflect city streetlights. The yarn leads behind a leaning wooden crate stacked in a corner. Emotional, moody lighting.*
+* **SFX / Music:** Music softens to a melancholic piano chime; wind whistles lightly.
 * **Narration:**  
-  *"When you finally woke up, he was gone."*  
-* **Dialogue (Maya - Whisper):**  
-  *"You saved me..."*
+  *"She expected to find shredded pillows, or a cat having the time of his life. But what she found stopped her in her tracks."*
 
 ---
 
-### Scene 5: The Promise Kept (0:42 - 0:52)
-* **Duration:** 10s  
-* **Scene Description:** Maya wipes her tear and smiles with fierce determination. Her hands rapidly fold a sheet of brilliant turquoise craft paper. She places the brand-new paper dragon onto the nightstand and whispers into its paper ear. Suddenly, its ink-drawn eyes blink, its wings flap, and it playfully nudges her index finger.  
-* **Visual Prompt (9:16):** *Vertical close-up. Little girl’s hands gently place a freshly folded turquoise origami dragon on a sunlit wooden desk. The new dragon pops to life, tilting its head with a happy expression and nuzzling her fingertip. Magical warmth, uplifting atmosphere.*  
+### **Scene 4: The Twist**
+* **Duration:** 0:31 – 0:43 (12s)
+* **Scene Description:** Mrs. Gable kneels slowly, lifting a cardboard flap. Inside the crate is not a play den, but a huge, clumsily woven, multi-colored nest of tangled yarn—yellow, teal, lavender, and pink. Nestled in the center is Pip, a tiny, shivering puppy. Barnaby is curled protectively around him, tucking the pink yarn over the puppy’s back with his chin to keep him warm.
+* **Visual Prompt:**  
+  *3D animation, 9:16. Close-up inside a cardboard box shelter. A giant, tangled, vibrant nest of stolen colorful yarn. In the middle, a tiny trembling white puppy is kept warm by the ginger cat, who is lovingly nuzzling him and pulling the blanket of yarn over the puppy's shoulders. Extremely emotional, heartwarming, tearful aesthetic.*
+* **SFX / Music:** A warm, emotional orchestral swell (strings and harp).
+* **Dialogue (Mrs. Gable):**  
+  *(Soft gasp, hand to her chest)* “Oh… sweet boy. You weren't playing at all.”
+
+---
+
+### **Scene 5: A Real Home**
+* **Duration:** 0:43 – 0:53 (10s)
+* **Scene Description:** Fast forward to a warm, crackling fireplace in Mrs. Gable’s living room. Barnaby and Pip are fast asleep together in a plush double-wide pet bed. Both are wearing matching, beautifully hand-knitted little sweaters made by Mrs. Gable. Mrs. Gable sits in her rocking chair, smiling down at them with a cup of tea. Barnaby’s ear twitches as he purrs contentedly.
+* **Visual Prompt:**  
+  *3D animation, 9:16. A cozy glowing fireplace inside a vintage cottage. A ginger cat and a small white puppy sleeping peacefully curled up together in a luxury dog bed. Both wear adorable custom-knit matching pastel sweaters. Mrs. Gable smiles warmly in background rocking chair. Cozy, family-friendly, tear-jerking warmth.*
+* **SFX / Music:** Gentle acoustic guitar resolve; loud, deep cat purring; fire crackles.
 * **Narration:**  
-  *"Because real guardians never die... they just wait to be remade."*  
-* **Dialogue (Maya):**  
-  *"Welcome back, buddy."*  
-* **Dialogue (New Dragon SFX):**  
-  *(A tiny, cheerful chirp: "Pip-pip!")*
+  *"Some thieves take what they want. Others only steal what someone else needs to survive."*
+* **On-Screen Text (Final 3 seconds):**  
+  *Adopt, Don't Shop. ❤️*
