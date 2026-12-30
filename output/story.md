@@ -1,76 +1,76 @@
-**Title:** The Cobbler’s Stray  
+**Title:** The Whispering Shadow  
 **Format:** YouTube Shorts (9:16 Vertical)  
-**Estimated Duration:** 50 seconds  
-**Tone:** Heartwarming, gentle, uplifting  
+**Estimated Duration:** 50–55 seconds  
+**Target Audience:** Family / All Ages  
 
 ---
 
 ### **Character Descriptions**
 
-1. **Barnaby (The Cobbler):**  
-   An elderly craftsman in his late 60s with silver-gray hair, kind hazel eyes behind round brass spectacles, wearing a brown canvas apron over a soft flannel shirt. Warm, patient demeanor.
+1. **Leo (7 years old):**
+   * *Appearance:* Messy curly brown hair, oversized round glasses, wearing dark-blue dinosaur-patterned pajamas and striped socks.
+   * *Personality:* Imaginative, cautious, but possesses quiet bravery and a big heart.
+   * *Design Style:* Stylized 3D animation (Pixar/DreamWorks inspired), expressive big eyes, warm lighting.
 
-2. **Patch (The Stray Pup):**  
-   A scruffy, expressive terrier mix with butterscotch fur, floppy ears, and an unmistakable missing rear left paw. Resilient, sweet-tempered, and determined.
+2. **Grumble (The Monster):**
+   * *Appearance:* A small, rounded shadow creature made of soft, misty midnight-blue fur. He has two large, luminous bioluminescent sky-blue eyes, slightly droopy dog-like ears, and no sharp teeth.
+   * *Personality:* Shy, timid, and secretly lonely.
+   * *Design Style:* Whimsical and cute, blending shadowy textures with soft fuzziness to look huggable rather than frightening.
 
 ---
 
 ### **Scene-by-Scene Breakdown**
 
-#### **Scene 1: The Daily Thief (0:00 – 0:10)**
+#### **Scene 1: The Midnight Growl (0:00 – 0:10)**
 * **Visual Description:**  
-  Inside a cozy, sunlit cobbler shop smelling of cedar and wax. The bottom of the wooden door creaks open. Patch hops in nimbly on three legs, snatches a discarded strip of thick brown leather from the floor bin, and darts back out. Barnaby watches through his spectacles with a curious smile.
+  Night in a cozy child's bedroom. Leo pulls his blanket up to his nose, trembling under a single bedside lamp. From beneath the wooden bed frame, a deep, ominous rumbling sound vibrates the floorboards. Leo grips a handheld gadget made of tin foil, antennae, and an old digital alarm clock: his homemade "Monster Translator."
+* **Visual Prompt (Vertical 9:16):**  
+  *3D Pixar style, vertical composition. A 7-year-old boy named Leo with messy brown curls and round glasses peeks over his duvet in fear, dark cozy bedroom illuminated by warm golden lamp light, shadows lurking beneath the bed, cinematic lighting, ultra-detailed, depth of field, cozy atmosphere.*
+* **SFX:** Low, booming, distorted growl: *"GRRR-WUUUMPH..."*
 * **Narration:**  
-  *"Every afternoon at four, the three-legged stray broke into Barnaby’s shop... just to steal scraps of leather."*
-* **Visual Prompt (AI Animation/Generative Video):**  
-  *Vertical 9:16, 3D Pixar-style animation. A sun-drenched, rustic shoe repair shop. A cute, scruffy terrier pup with only three legs stealthily grabs a strip of soft brown leather in his mouth and hops quickly out the wooden flap door. Warm golden-hour lighting, cinematic depth of field.*
-* **Dialogue:**  
-  **Barnaby (whispering chuckling):** *"What are you building, little guy?"*
+  *"Everyone warned Leo never to look beneath his bed. Nobody told him what the monster was actually saying."*
 
 ---
 
-#### **Scene 2: The Secret Workshop (0:10 – 0:20)**
+#### **Scene 2: Into the Shadows (0:10 – 0:22)**
 * **Visual Description:**  
-  Dusk settles over a quaint cobblestone alley. Barnaby quietly follows tiny paw prints in the light snow to an upturned wooden fruit crate tucked beneath an old bakery staircase.
-* **Narration:**  
-  *"Barnaby finally followed him down the frozen alley to see where the scraps were going."*
-* **Visual Prompt:**  
-  *Vertical 9:16, 3D Pixar-style animation. A kind elderly man with round spectacles quietly peeking behind a weathered wooden crate in a snowy, magical cobblestone alley at twilight. Soft falling snowflakes, glowing street lanterns in the background.*
-* **Dialogue:**  
-  *(Soft ambient wind and gentle puppy whimpering)*
+  Leo slides off the mattress onto the rug. He switches on his glowing gadget. The translator screen flickers with green retro static. He cautiously points the microphone toward the pitch-black void under the dust ruffle. Two glowing blue circles blink out from the darkness. Another rumbling sound echoes.
+* **Visual Prompt (Vertical 9:16):**  
+  *3D animation, close-up side angle. Leo kneeling on a wooden floor in dinosaur pajamas, pointing a glowing DIY retro gadget under the bed, two luminous sky-blue eyes glowing gently from the dark shadows under the bedframe, mysterious and suspenseful mood, volumetric dust motes, 9:16 ratio.*
+* **Leo (Whispering):**  
+  *"Translator on... decode frequency."*
+* **SFX:** Mechanical beep-boop noises, static crackle.
 
 ---
 
-#### **Scene 3: The Discovery (0:20 – 0:30)**
+#### **Scene 3: The Translation (0:22 – 0:34)**
 * **Visual Description:**  
-  Close-up inside the crate. Patch sits beside a messy pile of string and leather. With clumsy paws and teeth, he desperately tries to wrap the leather around his missing hind stump, trying to make himself a foot so he can run like other dogs. The makeshift wrap unravels and falls off. Patch drops his ears in quiet sadness.
+  The camera zooms onto the gadget's digital screen. The static clears into smooth digital text while a soft, synthesized audio voice speaks through the tin speaker. Leo’s wide, terrified eyes suddenly soften in total shock.
+* **Visual Prompt (Vertical 9:16):**  
+  *Extreme close-up on a vintage retro-futuristic digital screen displaying glowing green letters that read: 'PLEASE DON'T TURN OFF THE LAMP', reflected in the round lenses of a young boy's glasses, emotional cinematic lighting, stylized 3D render.*
+* **Translator Voice (Subtitled):**  
+  *"Please... don't turn off the lamp. The dark is really scary."*
 * **Narration:**  
-  *"He wasn’t playing. The little pup was trying to build himself a leg."*
-* **Visual Prompt:**  
-  *Vertical 9:16, 3D Pixar-style animation. Emotional close-up inside a cardboard den. A scruffy three-legged puppy trying to tie leather scraps and twine around his missing back leg. Big, glossy, sorrowful puppy eyes as the makeshift wrap falls apart. Heartbreaking, tender atmosphere.*
-* **Dialogue:**  
-  **Patch:** *(Soft, frustrated whimper)*
+  *"The terrible beast wasn't roaring to hunt."*
 
 ---
 
-#### **Scene 4: The Empty Bin (0:30 – 0:40)**
+#### **Scene 4: The Shared Light (0:34 – 0:45)**
 * **Visual Description:**  
-  The following evening. A heavy snowfall. Patch limps to the shop window, shivering. He looks into the usual scrap bin, but it is completely empty. Patch lowers his head, turns around, and starts to limp away into the cold.
-* **Narration:**  
-  *"The next day, the scrap bin was completely bare. Defeated, Patch turned to leave..."*
-* **Visual Prompt:**  
-  *Vertical 9:16, 3D Pixar-style animation. A three-legged stray dog outside a frosted glass shop window in the cold snow. Sad body language, drooping ears, cold blue night tones contrasting with warm light spilling from inside the shop.*
-* **Dialogue:**  
-  *(A soft brass shop bell rings: DING-LING)*
+  The creature, Grumble, timidly waddles out from under the bed. He is tiny, fluffy, and shivering, holding a frayed miniature thimble like a security blanket. Leo smiles gently, reaches onto his nightstand, and picks up his portable glowing star nightlight. He holds it out toward Grumble.
+* **Visual Prompt (Vertical 9:16):**  
+  *Wide shot, heartwarming scene. A small, round, fuzzy midnight-blue shadow monster with large sweet blue eyes standing nervously on a bedroom carpet. A young boy in pajamas kneels down with a gentle smile, offering a glowing golden star toy, soft magical ambient lighting, 3D animated style.*
+* **Leo (Softly):**  
+  *"Here. You can hold onto this tonight."*
+* **SFX:** Tiny, happy, chirping purr from Grumble.
 
 ---
 
-#### **Scene 5: The Masterpiece (0:40 – 0:50)**
+#### **Scene 5: Safe and Sound (0:45 – 0:55)**
 * **Visual Description:**  
-  Barnaby opens the door and gently kneels in the snow. In his hands is a tiny, custom-crafted red leather bootie fitted with a flexible brass spring base. Barnaby gently slides it onto Patch’s leg and buckles a soft golden strap. Patch tentatively taps the ground—it holds! He takes a joyful hop, leaps into Barnaby’s chest, licking his face as Barnaby hugs him tight into his warm coat.
+  Overhead establishing shot. Leo is tucked into bed asleep, a peaceful smile on his face. Curled up right on the pillow next to his head is Grumble, fast asleep, hugging the glowing golden star like a teddy bear. A soft golden aura bathes the entire room in warmth.
+* **Visual Prompt (Vertical 9:16):**  
+  *Top-down cozy shot in 3D animated style. A young boy sleeping peacefully on a pillow beside a small, fluffy, round shadow creature cuddling a warm glowing star nightlight, gentle golden glow, tranquil bedtime atmosphere, masterfully rendered cinematic lighting.*
 * **Narration:**  
-  *"Barnaby didn't just give him a fourth leg. He gave him a home."*
-* **Visual Prompt:**  
-  *Vertical 9:16, 3D Pixar-style animation. Joyful emotional climax. An elderly cobbler kneeling in the snow, fitting a polished, tiny red leather bootie with a brass spring onto a scruffy puppy's hind leg. The dog joyfully jumps into the man's arms, wagging his tail furiously. Warm glow, falling snow, uplifting family-friendly movie moment.*
-* **Dialogue:**  
-  **Barnaby (tearing up, smiling):** *"Now... let's walk home together."*
+  *"Sometimes, the things we fear most... are just waiting for a little bit of light."*
+* **SFX:** Soft lullaby chime fading out into gentle snoring.
