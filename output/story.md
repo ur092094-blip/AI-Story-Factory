@@ -1,76 +1,71 @@
-**Title:** The Whispering Shadow  
+**Title:** The Light Thief  
 **Format:** YouTube Shorts (9:16 Vertical)  
 **Estimated Duration:** 50–55 seconds  
-**Target Audience:** Family / All Ages  
+**Target Audience:** All ages / Family-friendly  
 
 ---
 
 ### **Character Descriptions**
 
-1. **Leo (7 years old):**
-   * *Appearance:* Messy curly brown hair, oversized round glasses, wearing dark-blue dinosaur-patterned pajamas and striped socks.
-   * *Personality:* Imaginative, cautious, but possesses quiet bravery and a big heart.
-   * *Design Style:* Stylized 3D animation (Pixar/DreamWorks inspired), expressive big eyes, warm lighting.
-
-2. **Grumble (The Monster):**
-   * *Appearance:* A small, rounded shadow creature made of soft, misty midnight-blue fur. He has two large, luminous bioluminescent sky-blue eyes, slightly droopy dog-like ears, and no sharp teeth.
-   * *Personality:* Shy, timid, and secretly lonely.
-   * *Design Style:* Whimsical and cute, blending shadowy textures with soft fuzziness to look huggable rather than frightening.
+*   **Rusty:** A small, chubby helper robot forged from weathered brass and aged iron. He has large, expressive amber-lit optical lenses, slightly mismatched tread-feet, and tiny patches of green moss clinging to his metal shoulders.
+*   **Lily:** A curious, kind-hearted 7-year-old girl with dark curly hair tied in low buns, wearing an oversized bright yellow hooded raincoat and red rubber boots.
 
 ---
 
-### **Scene-by-Scene Breakdown**
+### **Scene 1: The Midnight Heist (0:00 – 0:10)**
 
-#### **Scene 1: The Midnight Growl (0:00 – 0:10)**
-* **Visual Description:**  
-  Night in a cozy child's bedroom. Leo pulls his blanket up to his nose, trembling under a single bedside lamp. From beneath the wooden bed frame, a deep, ominous rumbling sound vibrates the floorboards. Leo grips a handheld gadget made of tin foil, antennae, and an old digital alarm clock: his homemade "Monster Translator."
-* **Visual Prompt (Vertical 9:16):**  
-  *3D Pixar style, vertical composition. A 7-year-old boy named Leo with messy brown curls and round glasses peeks over his duvet in fear, dark cozy bedroom illuminated by warm golden lamp light, shadows lurking beneath the bed, cinematic lighting, ultra-detailed, depth of field, cozy atmosphere.*
-* **SFX:** Low, booming, distorted growl: *"GRRR-WUUUMPH..."*
-* **Narration:**  
-  *"Everyone warned Leo never to look beneath his bed. Nobody told him what the monster was actually saying."*
-
----
-
-#### **Scene 2: Into the Shadows (0:10 – 0:22)**
-* **Visual Description:**  
-  Leo slides off the mattress onto the rug. He switches on his glowing gadget. The translator screen flickers with green retro static. He cautiously points the microphone toward the pitch-black void under the dust ruffle. Two glowing blue circles blink out from the darkness. Another rumbling sound echoes.
-* **Visual Prompt (Vertical 9:16):**  
-  *3D animation, close-up side angle. Leo kneeling on a wooden floor in dinosaur pajamas, pointing a glowing DIY retro gadget under the bed, two luminous sky-blue eyes glowing gently from the dark shadows under the bedframe, mysterious and suspenseful mood, volumetric dust motes, 9:16 ratio.*
-* **Leo (Whispering):**  
-  *"Translator on... decode frequency."*
-* **SFX:** Mechanical beep-boop noises, static crackle.
+*   **Scene Description:** A rainy, neon-lit city alley at night. Street lamps suddenly flicker and die one by one, plunging the block into darkness. From the shadows, Rusty scampers past with a makeshift battery pack strapped to his back, sparks fizzing around him.
+*   **Visual Prompt (for AI / 3D Animators):**  
+    *Vertical 9:16, Pixar-style 3D animation, moody rainy cyberpunk city alley, flickering streetlights turning black, cute chubby vintage brass robot running away carrying a heavy glowing blue battery backpack, cinematic low-angle lighting, atmospheric rain droplets.*
+*   **Narration (Voiceover):**  
+    *"Every midnight, Rusty stole the city's electricity... and plunged whole neighborhoods into total darkness."*
+*   **Dialogue:**  
+    *None (Sound effects: buzzing electrical zaps, heavy metal footsteps splashing in puddles).*
 
 ---
 
-#### **Scene 3: The Translation (0:22 – 0:34)**
-* **Visual Description:**  
-  The camera zooms onto the gadget's digital screen. The static clears into smooth digital text while a soft, synthesized audio voice speaks through the tin speaker. Leo’s wide, terrified eyes suddenly soften in total shock.
-* **Visual Prompt (Vertical 9:16):**  
-  *Extreme close-up on a vintage retro-futuristic digital screen displaying glowing green letters that read: 'PLEASE DON'T TURN OFF THE LAMP', reflected in the round lenses of a young boy's glasses, emotional cinematic lighting, stylized 3D render.*
-* **Translator Voice (Subtitled):**  
-  *"Please... don't turn off the lamp. The dark is really scary."*
-* **Narration:**  
-  *"The terrible beast wasn't roaring to hunt."*
+### **Scene 2: The Spark Trail (0:10 – 0:20)**
+
+*   **Scene Description:** The next evening. Warning sirens echo distantly as city drones scan the dark streets. Lily stands under an umbrella, spotting glowing neon-blue footprints left behind in the wet mud near an abandoned subway grating. She pulls down her hood and follows them down the stairs.
+*   **Visual Prompt:**  
+    *Vertical 9:16, stylized cinematic 3D, a little girl in an oversized bright yellow raincoat holding an umbrella, peering into a dark subway entrance with glowing blue spark footprints leading down into the shadows, mysterious and suspenseful atmosphere.*
+*   **Narration (Voiceover):**  
+    *"The city called him a menace. But seven-year-old Lily followed the sparks into the forgotten tunnels below."*
+*   **Dialogue:**  
+    *None.*
 
 ---
 
-#### **Scene 4: The Shared Light (0:34 – 0:45)**
-* **Visual Description:**  
-  The creature, Grumble, timidly waddles out from under the bed. He is tiny, fluffy, and shivering, holding a frayed miniature thimble like a security blanket. Leo smiles gently, reaches onto his nightstand, and picks up his portable glowing star nightlight. He holds it out toward Grumble.
-* **Visual Prompt (Vertical 9:16):**  
-  *Wide shot, heartwarming scene. A small, round, fuzzy midnight-blue shadow monster with large sweet blue eyes standing nervously on a bedroom carpet. A young boy in pajamas kneels down with a gentle smile, offering a glowing golden star toy, soft magical ambient lighting, 3D animated style.*
-* **Leo (Softly):**  
-  *"Here. You can hold onto this tonight."*
-* **SFX:** Tiny, happy, chirping purr from Grumble.
+### **Scene 3: The Vault Door (0:20 – 0:30)**
+
+*   **Scene Description:** Deep underground in a dark, rusted bunker corridor. Rusty struggles to push open a massive, sealed industrial blast door. Lily quietly watches from behind a pillar. Rusty turns around suddenly, his glowing amber eyes blinking in shock.
+*   **Visual Prompt:**  
+    *Vertical 9:16, moody underground bunker, rusted steel walls, cute round brass robot caught red-handed trying to push open a gigantic vault door, round glowing yellow eyes wide in surprise, little girl peeking softly around a concrete beam, warm rim light.*
+*   **Dialogue (Lily - soft, gentle whisper):**  
+    *"Rusty... what are you hiding?"*
+*   **Narration (Voiceover):**  
+    *"She expected a secret weapon..."*
 
 ---
 
-#### **Scene 5: Safe and Sound (0:45 – 0:55)**
-* **Visual Description:**  
-  Overhead establishing shot. Leo is tucked into bed asleep, a peaceful smile on his face. Curled up right on the pillow next to his head is Grumble, fast asleep, hugging the glowing golden star like a teddy bear. A soft golden aura bathes the entire room in warmth.
-* **Visual Prompt (Vertical 9:16):**  
-  *Top-down cozy shot in 3D animated style. A young boy sleeping peacefully on a pillow beside a small, fluffy, round shadow creature cuddling a warm glowing star nightlight, gentle golden glow, tranquil bedtime atmosphere, masterfully rendered cinematic lighting.*
-* **Narration:**  
-  *"Sometimes, the things we fear most... are just waiting for a little bit of light."*
-* **SFX:** Soft lullaby chime fading out into gentle snoring.
+### **Scene 4: The Secret Meadow (0:30 – 0:45)**
+
+*   **Scene Description:** The vault door creaks open, flooding the screen with radiant, warm golden light. Inside sits a breathtaking underground greenhouse: lush green grass, fluttering paper-thin blue butterflies, and thousands of vibrant sunflowers thriving beneath improvised sun-lamps powered by Rusty's battery banks. Rusty gently drips water from his mechanical finger onto a tiny bud.
+*   **Visual Prompt:**  
+    *Vertical 9:16, breathtaking visual reveal, warm golden volumetric sunlight beams, hidden underground greenhouse inside an industrial vault, blooming giant sunflowers, lush green moss, glowing blue butterflies fluttering, emotional and awe-inspiring Pixar aesthetic.*
+*   **Narration (Voiceover):**  
+    *"...but she found the last living meadow on Earth, kept alive by his stolen warmth."*
+*   **Dialogue:**  
+    *None (Sound effects: gentle ambient nature sounds, chirping, soft acoustic piano crescendo).*
+
+---
+
+### **Scene 5: The Gift of Life (0:45 – 0:55)**
+
+*   **Scene Description:** Rusty’s chest core suddenly flashes a warning red: **[BATTERY: 0%]**. His eyes dim, and he collapses onto his knees. Lily gasps, kneels beside him, and gently plucks a glowing sunflower. She touches its luminous stem to his chest port; the flower's golden bio-energy surges into Rusty. His amber eyes snap open, sparkling green, and he tilts his head in wonder. Lily wraps her arms around him in a tight hug as golden petals drift around them.
+*   **Visual Prompt:**  
+    *Vertical 9:16, heartwarming emotional climax, little girl hugging a small rusted brass robot among tall golden sunflowers, magical glowing green bio-luminescent energy radiating from the robot's chest core, floating glowing petals, tearful happy expression, ultra-soft cinematic depth of field.*
+*   **Narration (Voiceover):**  
+    *"He gave all his power to save life... so life returned the favor."*
+*   **Dialogue (Lily):**  
+    *"You're not a thief, Rusty. You're our gardener."*
